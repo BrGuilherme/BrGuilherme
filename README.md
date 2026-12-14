@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @BrGuilherme
-- 👀 I’m interested in infrastructure, cybersecurity and networks.
+- 👀 I’m interested in infrastructure and networks.
 - 🌱 I’m currently learning infrastructure, structured cabling, programming language.
 
 <!---
